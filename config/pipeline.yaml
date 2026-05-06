@@ -1,0 +1,4 @@
+chunker: recursive
+embedder: e5
+retriever: hybrid
+llm: ollama

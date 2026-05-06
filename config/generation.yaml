@@ -1,0 +1,10 @@
+model: qwen2.5:7b
+temperature: 0.1
+max_tokens: 1024
+top_p: 0.9
+repeat_penalty: 1.1
+show_sources: true
+stream_response: false
+system_prompt: "Ты помощник студента НИУ ВШЭ. Отвечай строго на основе предоставленного контекста."
+user_prompt_template: "Контекст:\n{context}\n\nВопрос: {question}\n\nОтвет:"
+no_answer_phrase: "В доступных материалах не нашлось точного ответа на этот вопрос."

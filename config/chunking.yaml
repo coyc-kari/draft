@@ -1,0 +1,30 @@
+strategy: recursive
+
+fixed_size:
+  chunk_size: 1000
+  overlap: 100
+
+recursive:
+  chunk_size: 1000
+  overlap: 100
+  separators: ["\n\n", "\n", ". ", " "]
+
+semantic:
+  threshold: 0.3
+  min_chunk_size: 100
+  model: paraphrase-multilingual-MiniLM-L12-v2
+
+parent_child:
+  parent_size: 1000
+  child_size: 250
+  parent_overlap: 100
+  child_overlap: 25
+
+late_chunking:
+  model: jinaai/jina-embeddings-v2-base-en
+  max_tokens: 8192
+
+proposition:
+  llm_url: http://localhost:11434
+  llm_model: qwen2.5:7b
+  max_propositions: 30

@@ -1,0 +1,4 @@
+model: e5
+batch_size: 32
+device: cpu
+normalize: true

@@ -1,0 +1,18 @@
+pre_retrieval:
+  enabled: false
+  methods: []
+  llm_url: http://localhost:11434
+  llm_model: qwen2.5:7b
+  multi_query_n: 3
+
+retrieval:
+  mode: hybrid
+  fusion: rrf
+  top_k_chunks: 10
+  rrf_k: 60
+
+post_retrieval:
+  enabled: true
+  reranker_enabled: true
+  mmr_enabled: false
+  mmr_lambda: 0.7
